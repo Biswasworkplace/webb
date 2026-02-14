@@ -1,0 +1,43 @@
+/* Organic Chemistry Notes — chemistry-friendly formatting */
+
+/* Reaction schemes in code blocks: preserve spacing, monospace */
+pre code {
+  font-family: "Roboto Mono", "Consolas", monospace;
+  white-space: pre;
+  line-height: 1.4;
+}
+
+/* Tables: readable for reagents and comparisons */
+.md-typeset table:not([class]) {
+  font-size: 0.85rem;
+  border-radius: 0.2rem;
+}
+
+.md-typeset table:not([class]) th {
+  background-color: var(--md-default-fg-color--lightest);
+  font-weight: 600;
+}
+
+/* Admonition for "Exam point", "Memory trick", "Quick revision" */
+.md-typeset .admonition.exam,
+.md-typeset details.exam {
+  border-color: rgb(255, 193, 7);
+}
+
+.md-typeset .exam > .admonition-title,
+.md-typeset .exam > summary {
+  background-color: rgba(255, 193, 7, 0.15);
+}
+
+/* Subscript/superscript in text (e.g. H₂O, OH⁻) — already handled by default */
+/* MathJax overrides if needed */
+.arithmatex {
+  overflow-x: auto;
+}
+
+/* Print: avoid breaking tables and reaction schemes */
+@media print {
+  table, pre {
+    page-break-inside: avoid;
+  }
+}
