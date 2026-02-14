@@ -1,0 +1,6 @@
+# Organic Chemistry Notes — MkDocs project
+# Install: pip install -r requirements.txt
+
+mkdocs>=1.5.0
+mkdocs-material>=9.5.0
+pymdown-extensions>=10.0

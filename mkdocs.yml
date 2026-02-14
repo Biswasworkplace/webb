@@ -1,0 +1,142 @@
+# Organic Chemistry Notes — MkDocs + Material theme
+# Run: mkdocs serve
+
+site_name: Organic Chemistry Notes
+site_description: Exam-ready notes for CSIR-NET, GATE, GPAT, IIT-JAM, MSc, BSc & Pharma
+site_author: Organic Chemistry Notes
+site_url: https://example.com
+
+repo_url: ''
+edit_uri: ''
+copyright: Organic Chemistry Notes — for educational use only
+
+theme:
+  name: material
+  language: en
+  palette:
+    # Light mode
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: teal
+      accent: amber
+      toggle:
+        icon: material/brightness-7
+        name: Dark mode
+    # Dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: teal
+      accent: amber
+      toggle:
+        icon: material/brightness-4
+        name: Light mode
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.sections
+    - navigation.expand
+    - navigation.path
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.tabs.link
+    - content.code.copy
+  font:
+    text: Roboto
+    code: Roboto Mono
+  icon:
+    repo: fontawesome/brands/github
+
+plugins:
+  - search:
+      lang: en
+
+markdown_extensions:
+  - abbr
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+
+extra_javascript:
+  - https://polyfill.io/v3/polyfill.min.js?features=es6
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
+
+extra_css:
+  - stylesheets/chemistry.css
+
+extra:
+  generator: false
+
+nav:
+  - Home: index.md
+  - Syllabus:
+    - Exam-wise syllabus: syllabus.md
+    - Website outline: outline.md
+  - Chapters:
+    - All chapters (index): chapters/placeholder.md
+    - Basics & bonding: chapters/basics-bonding.md
+    - Stereochemistry: chapters/stereochemistry.md
+    - Reactive intermediates: chapters/reactive-intermediates.md
+    - Reaction mechanisms (SN1/SN2, E1/E2): chapters/reaction-mechanisms.md
+    - Hydrocarbons: chapters/hydrocarbons.md
+    - Aromaticity & benzene: chapters/aromatics.md
+    - Alcohols, phenols, ethers: chapters/alcohols-phenols-ethers.md
+    - Carbonyl compounds: chapters/carbonyls.md
+    - Enols, enolates & C–C bond formation:
+      - Aldol condensation: chapters/enols-enolates/aldol-condensation.md
+    - Amines & nitrogen compounds: chapters/amines.md
+    - Name reactions: chapters/name-reactions.md
+    - Heterocycles: chapters/heterocycles.md
+    - Spectroscopy: chapters/spectroscopy.md
+    - Bio-organic & natural products: chapters/bio-organic.md
+    - Pericyclic reactions: chapters/pericyclic.md
+    - Retrosynthesis: chapters/retrosynthesis.md
+  - Study resources: external-resources.md
+  - Chemicals:
+    - Organic reagents: reagents/index.md
+    - Oxidizing agents:
+      - Index: reagents/oxidizing-agents/index.md
+      - Cerium ammonium nitrate (CAN): reagents/oxidizing-agents/cerium-ammonium-nitrate.md
+      - Chromium trioxide: reagents/oxidizing-agents/chromium-trioxide.md
+      - Collins reagent: reagents/oxidizing-agents/collins-reagent.md
+      - DDQ: reagents/oxidizing-agents/ddq.md
+      - Dess-Martin periodinane (DMP): reagents/oxidizing-agents/dess-martin-periodinane.md
+      - DMSO (Swern): reagents/oxidizing-agents/dmso-swern.md
+      - Hydrogen peroxide: reagents/oxidizing-agents/hydrogen-peroxide.md
+      - IBX: reagents/oxidizing-agents/ibx.md
+      - Jones reagent: reagents/oxidizing-agents/jones-reagent.md
+      - Potassium permanganate: reagents/oxidizing-agents/potassium-permanganate.md
+      - MCPBA: reagents/oxidizing-agents/mcpba.md
+      - Sodium hypochlorite: reagents/oxidizing-agents/sodium-hypochlorite.md
+      - Sodium periodate: reagents/oxidizing-agents/sodium-periodate.md
+      - Osmium tetroxide: reagents/oxidizing-agents/osmium-tetroxide.md
+      - Oxone: reagents/oxidizing-agents/oxone.md
+      - PCC: reagents/oxidizing-agents/pcc.md
+      - PDC: reagents/oxidizing-agents/pdc.md
+      - TEMPO: reagents/oxidizing-agents/tempo.md
+      - TPAP: reagents/oxidizing-agents/tpap.md
+  - Mechanisms:
+    - Overview: mechanisms/index.md
+    - SN2 substitution: mechanisms/sn2-substitution.md
+    - SN1 substitution: mechanisms/sn1-substitution.md
+    - E2 elimination: mechanisms/e2-elimination.md
+    - E1 elimination: mechanisms/e1-elimination.md
+  - About: about.md
